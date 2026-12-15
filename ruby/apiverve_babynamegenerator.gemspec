@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_babynamegenerator"
-  spec.version       = "1.2.7"
+  spec.version       = "1.2.8"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Baby Name Generator API - Ruby Client"
-  spec.description   = "Baby Name Generator suggests first and middle name combinations for boys and girls based on a selected gender. Paid plans can request multiple names at once and include child avatar images."
+  spec.description   = "Baby Name Generator suggests first and middle name combinations for boys, girls or unisex names, drawn from the names US parents chose over the last decade. Paid plans can request multiple names at once and include child avatar images."
   spec.homepage      = "https://apiverve.com/marketplace/babynamegenerator?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
