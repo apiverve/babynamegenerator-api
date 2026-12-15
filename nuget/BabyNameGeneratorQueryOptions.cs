@@ -11,7 +11,7 @@ namespace APIVerve.API.BabyNameGenerator
     public class BabyNameGeneratorQueryOptions
     {
         /// <summary>
-        /// The gender for the generated names
+        /// The gender for the generated names: male, female or unisex. boy, m, girl and f are accepted too
         /// </summary>
         [JsonProperty("gender")]
         public string Gender { get; set; }
