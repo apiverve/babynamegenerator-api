@@ -1,7 +1,7 @@
 Baby Name Generator API
 ============
 
-Baby Name Generator suggests first and middle name combinations for boys and girls based on a selected gender. Paid plans can request multiple names at once and include child avatar images.
+Baby Name Generator suggests first and middle name combinations for boys, girls or unisex names, drawn from the names US parents chose over the last decade. Paid plans can request multiple names at once and include child avatar images.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-babynamegenerator.svg)](https://pypi.org/project/apiverve-babynamegenerator/)
