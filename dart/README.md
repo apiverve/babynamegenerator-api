@@ -1,6 +1,6 @@
 # Baby Name Generator API - Dart/Flutter Client
 
-Baby Name Generator suggests first and middle name combinations for boys and girls based on a selected gender. Paid plans can request multiple names at once and include child avatar images.
+Baby Name Generator suggests first and middle name combinations for boys, girls or unisex names, drawn from the names US parents chose over the last decade. Paid plans can request multiple names at once and include child avatar images.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_babynamegenerator.svg)](https://pub.dev/packages/apiverve_babynamegenerator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_babynamegenerator: ^1.2.7
+  apiverve_babynamegenerator: ^1.2.8
 ```
 
 Then run:

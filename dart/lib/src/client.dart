@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/babynamegenerator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [gender] (required) - The gender for the generated names
+/// * [gender] (required) - The gender for the generated names: male, female or unisex. boy, m, girl and f are accepted too
 /// * [count] - The number of names to generate [min: 1, max: 100]
 /// * [includeAvatar] - Include an AI-generated child face avatar matching gender
 class BabynamegeneratorClient {
