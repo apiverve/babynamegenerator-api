@@ -1,6 +1,6 @@
 # [Baby Name Generator API](https://apiverve.com/marketplace/babynamegenerator?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Baby Name Generator suggests first and middle name combinations for boys and girls based on a selected gender. Paid plans can request multiple names at once and include child avatar images.
+Baby Name Generator suggests first and middle name combinations for boys, girls or unisex names, drawn from the names US parents chose over the last decade. Paid plans can request multiple names at once and include child avatar images.
 
 The Baby Name Generator API provides a simple, reliable way to integrate baby name generator functionality into your applications. Built for developers who need production-ready baby name generator capabilities without the complexity of building from scratch.
 

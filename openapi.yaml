@@ -2,9 +2,10 @@ openapi: 3.0.4
 info:
   title: Baby Name Generator
   description: >-
-    Baby Name Generator suggests first and middle name combinations for boys and
-    girls based on a selected gender. Paid plans can request multiple names at
-    once and include child avatar images.
+    Baby Name Generator suggests first and middle name combinations for boys,
+    girls or unisex names, drawn from the names US parents chose over the last
+    decade. Paid plans can request multiple names at once and include child
+    avatar images.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -28,7 +29,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The gender for the generated names
+          description: >-
+            The gender for the generated names: male, female or unisex. boy, m,
+            girl and f are accepted too
           example: male
         - name: count
           in: query
